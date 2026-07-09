@@ -11,6 +11,7 @@ This notebook builds an end-to-end pipeline to predict base salary using a compr
 - **Size:** 400,000 records × 36 columns
 - **Content:** Employee attributes (age, years of experience, years at company, team size, performance rating, etc.) and compensation details (bonus percentage, stock options value, base salary, total compensation, etc.)
 - **Target variable:** `base_salary`
+- **Dataset Link:** `https://drive.google.com/file/d/15p3C6keUg3ouP5HHWgaUbu32TrqeBmhI/view?usp=drivesdk`
 
 ## Project Pipeline
 
